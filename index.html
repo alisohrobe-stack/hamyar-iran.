@@ -1,0 +1,190 @@
+<!doctype html>
+<html lang="fa" dir="rtl">
+<head>
+<meta charset="utf-8"><meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover"><meta name="theme-color" content="#075b49">
+<meta name="description" content="همیار ایران؛ دستیار دانش‌نامه فارسی با بانک اطلاعاتی محلی و قابلیت جست‌وجوی آفلاین">
+<title>همیار ایران | دستیار دانش‌نامه فارسی</title>
+<style>
+:root{--deep:#064b3d;--green:#08775e;--mint:#dff4eb;--mint2:#eff9f5;--ink:#172f29;--muted:#71817b;--line:#dce9e3;--paper:#f5f8f6;--white:#fff;--shadow:0 10px 32px #123c2b12}
+*{box-sizing:border-box}html,body{margin:0;min-height:100%;font-family:Tahoma,"Segoe UI",sans-serif;color:var(--ink);background:var(--paper)}body{min-height:100dvh}.app{max-width:1080px;min-height:100dvh;margin:auto;background:var(--paper);display:flex;flex-direction:column}
+.topbar{height:76px;padding:12px 20px;display:flex;align-items:center;gap:12px;background:#fff;border-bottom:1px solid var(--line);position:sticky;top:0;z-index:5}.brandmark{width:46px;height:46px;border-radius:15px;background:linear-gradient(145deg,#0b8b6c,#064b3d);color:white;display:grid;place-items:center;font-size:24px;box-shadow:0 5px 14px #08775e30}.brand{flex:1}.brand strong{font-size:19px;display:block}.brand small{font-size:11px;color:var(--muted)}.offline{font-size:11px;color:#08734f;background:#e7f7ee;border:1px solid #ccebd9;padding:7px 11px;border-radius:30px;white-space:nowrap}.offline i{display:inline-block;width:7px;height:7px;background:#16a36d;border-radius:50%;margin-left:5px}
+.hero{margin:16px 16px 0;padding:20px 22px 18px;border-radius:22px;background:radial-gradient(circle at 90% 10%,#16876b 0,transparent 28%),linear-gradient(120deg,#063f35,#08745b);color:white;box-shadow:var(--shadow)}.hero h1{font-size:clamp(21px,4vw,29px);margin:0 0 5px}.hero p{margin:0;color:#d2e8df;font-size:12px;line-height:1.9}.hero-foot{display:flex;gap:8px;flex-wrap:wrap;margin-top:14px}.hero-foot span{font-size:10px;border:1px solid #ffffff38;background:#ffffff12;border-radius:20px;padding:5px 9px}
+.layout{display:grid;grid-template-columns:230px minmax(0,1fr);gap:14px;padding:14px 16px 20px;flex:1}.side,.chat{background:white;border:1px solid var(--line);border-radius:20px;box-shadow:var(--shadow)}.side{padding:16px;height:max-content}.side h2{font-size:14px;margin:0 0 12px}.categories{display:grid;gap:6px}.category{border:0;background:transparent;text-align:right;padding:10px;border-radius:11px;font:12px Tahoma;color:#53675f;cursor:pointer}.category:hover,.category.active{background:var(--mint2);color:var(--green);font-weight:bold}.side-note{margin-top:14px;padding-top:12px;border-top:1px solid var(--line);font-size:10px;color:var(--muted);line-height:2}.database-tools{margin-top:12px}.import-label{display:block;text-align:center;background:var(--green);color:white;border-radius:11px;padding:11px 8px;font:12px Tahoma;cursor:pointer}.import-help{font-size:10px;color:var(--muted);line-height:1.8;margin-top:7px}.chat{min-height:600px;display:flex;flex-direction:column;overflow:hidden}.chat-head{padding:15px 18px;border-bottom:1px solid var(--line);display:flex;align-items:center;gap:10px}.bot-avatar{width:38px;height:38px;border-radius:13px;background:var(--mint);color:var(--green);display:grid;place-items:center;font-size:20px}.chat-head strong{font-size:14px}.chat-head small{display:block;color:var(--muted);font-size:10px;margin-top:3px}.newchat{margin-right:auto;border:1px solid var(--line);background:#fff;border-radius:10px;padding:8px 11px;color:var(--green);font:11px Tahoma;cursor:pointer}.messages{padding:18px;display:flex;flex-direction:column;gap:14px;flex:1}.welcome{text-align:center;padding:16px 10px 8px}.welcome .bigicon{margin:0 auto 10px;width:62px;height:62px;border-radius:21px;background:linear-gradient(145deg,#e1f6ed,#f4fbf7);display:grid;place-items:center;font-size:30px;color:var(--green)}.welcome h2{font-size:18px;margin:0 0 5px}.welcome p{font-size:12px;color:var(--muted);margin:0;line-height:2}.bubble-row{display:flex;gap:9px;align-items:flex-start}.bubble-row.user{justify-content:flex-start}.bubble-row.bot{justify-content:flex-start}.mini-avatar{width:30px;height:30px;flex:none;border-radius:11px;background:var(--green);color:white;display:grid;place-items:center;font-size:15px}.bubble{max-width:min(88%,680px);border-radius:17px;padding:12px 14px;font-size:13px;line-height:2;white-space:pre-wrap;overflow-wrap:anywhere}.user .bubble{background:#dff4eb;border:1px solid #cce9dc;border-top-right-radius:5px}.bot .bubble{background:#fff;border:1px solid var(--line);box-shadow:0 4px 15px #123c2b09;border-top-right-radius:5px}.bubble h3{font-size:15px;margin:0 0 5px;color:var(--deep)}.bubble .category-tag{font-size:10px;color:var(--green);font-weight:bold}.source-line{border-top:1px solid var(--line);margin-top:9px;padding-top:7px;color:var(--muted);font-size:10px}.source-line b{color:#4d675d}.suggestions{padding:0 18px 14px}.suggestions strong{font-size:11px;display:block;margin-bottom:8px}.chips{display:flex;gap:7px;flex-wrap:wrap}.chip{border:1px solid #cbded5;background:#fff;border-radius:22px;padding:7px 11px;color:#356454;font:11px Tahoma;cursor:pointer}.chip:hover{background:var(--mint2)}.composer-wrap{padding:12px 15px 15px;border-top:1px solid var(--line);background:#fbfdfc}.composer{display:flex;gap:8px;align-items:center;background:white;border:1px solid #cbded5;border-radius:18px;padding:6px;box-shadow:0 5px 18px #123c2b0a}.composer input{flex:1;min-width:0;border:0;outline:0;padding:11px 12px;font:13px Tahoma;color:var(--ink);background:transparent}.send{width:43px;height:43px;border:0;border-radius:14px;background:var(--green);color:white;font-size:19px;cursor:pointer}.send:disabled{opacity:.5}.composer-hint{text-align:center;font-size:9px;color:#8a9992;margin-top:8px}.footer{text-align:center;color:#8a9992;font-size:9px;padding:0 12px 15px}
+@media(max-width:760px){.topbar{height:66px;padding:9px 13px}.brandmark{width:42px;height:42px}.brand strong{font-size:17px}.offline{font-size:9px;padding:6px 8px}.hero{margin:10px 10px 0;padding:17px 16px;border-radius:17px}.hero h1{font-size:22px}.layout{display:flex;flex-direction:column;padding:10px;gap:10px}.side{padding:11px 12px}.side h2{margin-bottom:8px}.categories{display:flex;overflow-x:auto;gap:6px;padding-bottom:2px}.category{white-space:nowrap;flex:none;background:#f7faf8;border:1px solid var(--line);padding:8px 10px}.side-note{display:none}.database-tools{min-width:190px}.import-help{max-width:240px}.chat{min-height:calc(100dvh - 270px);border-radius:17px}.chat-head{padding:12px 13px}.messages{padding:13px;gap:12px}.bubble{max-width:90%;font-size:12px;padding:10px 12px}.welcome{padding:13px 6px 5px}.welcome h2{font-size:16px}.suggestions{padding:0 13px 12px}.composer-wrap{padding:10px}.composer input{font-size:12px}.composer-hint{font-size:8px}}
+@media(min-width:761px){.app{min-height:100vh}.chat{min-height:670px}}
+</style></head>
+<body><div class="app">
+<header class="topbar"><div class="brandmark">هـ</div><div class="brand"><strong>همیار ایران</strong><small>دستیار دانش‌نامه فارسی</small></div><div class="offline"><i></i>بانک اطلاعاتی آفلاین</div></header>
+<section class="hero"><h1>دانش، همیشه همراه تو</h1><p>سؤالت را بپرس یا موضوعی را جست‌وجو کن؛ همیار ایران پاسخ‌های موجود در بانک دانش داخلی را پیدا می‌کند.</p><div class="hero-foot"><span>✓ بدون نیاز به اینترنت</span><span>✓ مناسب یادگیری</span><span>✓ منابع همراه پاسخ</span></div></section>
+<main class="layout"><aside class="side"><h2>دسته‌بندی دانش</h2><div class="categories" id="categories"></div><div class="side-note">بانک دانش روی همین دستگاه ذخیره می‌شود. برای افزودن هزاران مقاله، فایل‌های بانک دانش را یک‌بار وارد کن؛ بعد از آن جست‌وجو آفلاین انجام می‌شود.</div>
+<div class="database-tools">
+  <label class="import-label" for="dbfiles">＋ افزودن بانک دانش بزرگ</label>
+  <input id="dbfiles" type="file" accept=".json,.jsonl,application/json,text/plain" multiple hidden>
+  <div class="import-help" id="importhelp">فایل‌های JSON یا JSONL ویکی‌پدیای فارسی را مستقیم انتخاب کن.</div>
+</div></aside>
+<section class="chat"><div class="chat-head"><div class="bot-avatar">✦</div><div><strong>گفت‌وگو با همیار</strong><small id="dbstatus">در حال بارگذاری بانک اطلاعاتی…</small></div><button class="newchat" id="newchat">گفت‌وگوی تازه ↻</button></div>
+<div class="messages" id="messages"><div class="welcome"><div class="bigicon">✧</div><h2>سلام! من همیار ایران هستم</h2><p>در بانک دانش ذخیره‌شده جست‌وجو می‌کنم و مقاله‌های مرتبط را به تو نشان می‌دهم.<br>برای شروع، یکی از موضوعات زیر را انتخاب کن یا سؤالت را بنویس.</p></div></div>
+<div class="suggestions"><strong>موضوعات پیشنهادی</strong><div class="chips" id="chips"></div></div>
+<div class="composer-wrap"><form class="composer" id="form"><input id="question" placeholder="سؤال خود را بنویسید…" autocomplete="off"><button class="send" aria-label="ارسال سؤال">➤</button></form><div class="composer-hint">جست‌وجو فقط در مقاله‌های ذخیره‌شده روی همین دستگاه انجام می‌شود؛ پس از واردسازی، برای جست‌وجو اینترنت لازم نیست.</div></div></section></main>
+<div class="footer">همیار ایران · نسخه آزمایشی آفلاین · محتوای بانک دانش نیازمند توسعه و راستی‌آزمایی مستمر است.</div></div>
+<script>
+/* بانک اطلاعاتی محلی همیار ایران؛ نمونه آغازین قابل توسعه */
+window.HAMYAR_KNOWLEDGE = [
+{ id:1, title:'منظومه شمسی', category:'نجوم', keywords:'خورشید سیاره زمین مریخ مشتری زحل عطارد زهره اورانوس نپتون', body:'منظومه شمسی سامانه‌ای گرانشی است که خورشید در مرکز آن قرار دارد. هشت سیاره، قمرها، سیارک‌ها، دنباله‌دارها و اجرام کوچک‌تر به دور خورشید می‌گردند. زمین سومین سیاره از خورشید است. مشتری بزرگ‌ترین سیاره منظومه شمسی و عطارد نزدیک‌ترین سیاره به خورشید است.', source:'دانشنامه‌های پایه اخترشناسی؛ نیازمند تکمیل منبع دقیق در نسخه پژوهشی' },
+{ id:2, title:'سیاره زمین', category:'جغرافیا و علوم زمین', keywords:'زمین اقیانوس قاره جو آب حیات', body:'زمین سومین سیاره منظومه شمسی است و تنها سیاره شناخته‌شده‌ای است که در آن حیات وجود دارد. بیشتر سطح آن را آب پوشانده است. جو زمین از موجودات زنده محافظت می‌کند و به تنظیم دما کمک می‌کند.', source:'دانشنامه‌های پایه علوم زمین' },
+{ id:3, title:'فتوسنتز', category:'زیست‌شناسی', keywords:'گیاه کلروفیل نور خورشید دی اکسید کربن اکسیژن', body:'فتوسنتز فرایندی است که طی آن گیاهان، جلبک‌ها و برخی باکتری‌ها انرژی نور را به انرژی شیمیایی تبدیل می‌کنند. در گیاهان، آب و دی‌اکسید کربن با کمک نور به مواد قندی تبدیل می‌شوند و اکسیژن آزاد می‌شود.', source:'منابع آموزشی زیست‌شناسی' },
+{ id:4, title:'سلول', category:'زیست‌شناسی', keywords:'یاخته هسته غشا سیتوپلاسم اندامک', body:'سلول یاخته، واحد بنیادی ساختار و کارکرد جانداران است. برخی جانداران تنها از یک سلول تشکیل شده‌اند و بدن جانداران پرسلولی از سلول‌های تخصص‌یافته فراوان ساخته شده است.', source:'منابع آموزشی زیست‌شناسی' },
+{ id:5, title:'اتم', category:'شیمی و فیزیک', keywords:'پروتون نوترون الکترون هسته عنصر ماده', body:'اتم کوچک‌ترین واحد یک عنصر شیمیایی است که ویژگی‌های آن عنصر را حفظ می‌کند. اتم از هسته‌ای شامل پروتون و معمولاً نوترون و الکترون‌هایی پیرامون هسته تشکیل شده است.', source:'منابع آموزشی شیمی' },
+{ id:6, title:'جدول تناوبی', category:'شیمی و فیزیک', keywords:'عنصر شیمیایی گروه دوره مندلیف', body:'جدول تناوبی عناصر شیمیایی را بر اساس عدد اتمی و الگوهای تکرارشونده ویژگی‌ها مرتب می‌کند. ردیف‌ها دوره و ستون‌ها گروه نام دارند. این جدول ابزاری بنیادی برای مطالعه شیمی است.', source:'منابع آموزشی شیمی' },
+{ id:7, title:'قانون گرانش عمومی', category:'فیزیک', keywords:'نیوتن گرانش جرم فاصله نیرو سیاره', body:'قانون گرانش عمومی نیوتن بیان می‌کند هر دو جرم یکدیگر را جذب می‌کنند. اندازه نیرو با حاصل‌ضرب جرم‌ها متناسب و با مربع فاصله میان مرکز آن‌ها نسبت وارون دارد.', source:'منابع آموزشی فیزیک' },
+{ id:8, title:'انرژی', category:'فیزیک', keywords:'کار جنبشی پتانسیل گرما برق', body:'انرژی کمیتی فیزیکی است که توانایی انجام کار یا ایجاد تغییر را بیان می‌کند. شکل‌های رایج آن شامل انرژی جنبشی، پتانسیل، گرمایی، شیمیایی و الکتریکی است. در سامانه بسته، انرژی پایسته می‌ماند.', source:'منابع آموزشی فیزیک' },
+{ id:9, title:'عدد پی', category:'ریاضی', keywords:'ریاضیات دایره محیط قطر ۳٫۱۴۱۵۹', body:'عدد پی نسبت محیط هر دایره به قطر آن است. مقدار تقریبی آن ۳٫۱۴۱۵۹ است و عددی گنگ به شمار می‌رود؛ یعنی نمایش اعشاری نامتناهی و غیرتناوبی دارد.', source:'منابع آموزشی ریاضی' },
+{ id:10, title:'عدد اول', category:'ریاضی', keywords:'اعداد طبیعی بخش پذیر مقسوم علیه', body:'عدد اول عدد طبیعی بزرگ‌تر از یک است که دقیقاً دو مقسوم‌علیه مثبت دارد: یک و خودش. اعداد ۲، ۳، ۵، ۷ و ۱۱ نمونه‌هایی از اعداد اول هستند.', source:'منابع آموزشی ریاضی' },
+{ id:11, title:'جنگل‌های بارانی آمازون', category:'جغرافیا و محیط زیست', keywords:'آمازون برزیل جنگل بارانی تنوع زیستی رودخانه', body:'جنگل آمازون پهنه‌ای گسترده از جنگل‌های بارانی در آمریکای جنوبی است و بخش بزرگی از آن در برزیل قرار دارد. این زیست‌بوم تنوع زیستی بسیار بالایی دارد و در چرخه آب و کربن منطقه نقش مهمی ایفا می‌کند.', source:'منابع آموزشی جغرافیا و محیط زیست' },
+{ id:12, title:'اقیانوس آرام', category:'جغرافیا', keywords:'اقیانوس بزرگ آب آسیا آمریکا', body:'اقیانوس آرام بزرگ‌ترین و عمیق‌ترین اقیانوس زمین است. این اقیانوس میان آسیا و استرالیا از یک سو و قاره آمریکا از سوی دیگر گسترده شده است.', source:'منابع آموزشی جغرافیا' },
+{ id:13, title:'ایران', category:'تاریخ و جغرافیا', keywords:'ایران تهران آسیا فلات ایران البرز زاگرس', body:'ایران کشوری در غرب آسیاست. پایتخت آن تهران است. رشته‌کوه‌های البرز در شمال و زاگرس در غرب و جنوب‌غربی کشور امتداد دارند. ایران از نظر تاریخی و فرهنگی دارای میراثی چندلایه و کهن است.', source:'منابع جغرافیای عمومی' },
+{ id:14, title:'تمدن بین‌النهرین', category:'تاریخ', keywords:'سومر بابل آشور دجله فرات خط میخی', body:'بین‌النهرین ناحیه‌ای تاریخی میان رودهای دجله و فرات است. در این منطقه تمدن‌هایی مانند سومر، اکد، بابل و آشور شکل گرفتند. خط میخی از دستاوردهای مهم برخی جوامع این منطقه بود.', source:'منابع آموزشی تاریخ جهان' },
+{ id:15, title:'جاده ابریشم', category:'تاریخ', keywords:'تجارت آسیا اروپا راه بازرگانی فرهنگ', body:'جاده ابریشم نام شبکه‌ای از مسیرهای زمینی و دریایی بود که شرق آسیا را به آسیای مرکزی، خاورمیانه و اروپا پیوند می‌داد. افزون بر کالاها، دانش، فناوری، زبان‌ها و باورها نیز از این مسیرها جابه‌جا می‌شدند.', source:'منابع آموزشی تاریخ جهان' },
+{ id:16, title:'دموکراسی', category:'جامعه و حقوق', keywords:'حکومت مردم انتخابات مشارکت شهروند', body:'دموکراسی شیوه‌ای از سازمان‌دهی حکومت است که در آن مردم از راه‌هایی مانند انتخابات، نمایندگی و مشارکت عمومی در تصمیم‌گیری سیاسی نقش دارند. شکل‌ها و نهادهای دموکراتیک در کشورها متفاوت‌اند.', source:'منابع آموزش شهروندی' },
+{ id:17, title:'قانون اساسی', category:'حقوق و شهروندی', keywords:'حقوق قانون حکومت نهادها ساختار', body:'قانون اساسی سند بنیادینی است که ساختار حکومت، حدود اختیارات نهادها و اصول اصلی نظام حقوقی و سیاسی یک کشور را مشخص می‌کند. محتوای آن از کشوری به کشور دیگر متفاوت است.', source:'منابع مقدماتی حقوق عمومی' },
+{ id:18, title:'اقتصاد', category:'اقتصاد', keywords:'تولید مصرف توزیع منابع کمیابی بازار', body:'اقتصاد به مطالعه چگونگی تولید، توزیع و مصرف کالاها و خدمات می‌پردازد و بررسی می‌کند افراد، بنگاه‌ها و دولت‌ها چگونه با منابع محدود تصمیم می‌گیرند.', source:'منابع مقدماتی اقتصاد' },
+{ id:19, title:'تورم', category:'اقتصاد', keywords:'قیمت قدرت خرید شاخص کالا خدمات', body:'تورم به افزایش پایدار سطح عمومی قیمت کالاها و خدمات در یک اقتصاد گفته می‌شود. در شرایط تورمی، قدرت خرید هر واحد پول معمولاً کاهش می‌یابد. اندازه‌گیری آن اغلب با شاخص قیمت انجام می‌شود.', source:'منابع مقدماتی اقتصاد' },
+{ id:20, title:'رایانه', category:'فناوری', keywords:'کامپیوتر سخت افزار نرم افزار پردازنده حافظه', body:'رایانه دستگاهی الکترونیکی است که داده‌ها را طبق دستورالعمل‌ها پردازش می‌کند. سخت‌افزار اجزای فیزیکی مانند پردازنده و حافظه و نرم‌افزار مجموعه برنامه‌ها و دستورهایی است که اجرا می‌شوند.', source:'منابع مقدماتی علوم رایانه' },
+{ id:21, title:'اینترنت', category:'فناوری', keywords:'شبکه وب پروتکل ارتباط داده', body:'اینترنت شبکه‌ای جهانی از شبکه‌های رایانه‌ای به‌هم‌پیوسته است که با مجموعه‌ای از پروتکل‌ها ارتباط داده را ممکن می‌کند. وب یکی از خدماتی است که بر بستر اینترنت کار می‌کند.', source:'منابع مقدماتی فناوری اطلاعات' },
+{ id:22, title:'الگوریتم', category:'فناوری و ریاضی', keywords:'مراحل دستور حل مسئله برنامه نویسی', body:'الگوریتم دنباله‌ای محدود و روشن از دستورها برای حل یک مسئله یا انجام یک کار است. الگوریتم‌ها در ریاضیات، برنامه‌نویسی و بسیاری از فرایندهای روزمره کاربرد دارند.', source:'منابع مقدماتی علوم رایانه' },
+{ id:23, title:'یادگیری ماشین', category:'فناوری', keywords:'هوش مصنوعی داده مدل آموزش پیش بینی', body:'یادگیری ماشین شاخه‌ای از هوش مصنوعی است که در آن سامانه‌ها با استفاده از داده و روش‌های آماری، الگوها را می‌آموزند و برای پیش‌بینی یا تصمیم‌یار‌ی به کار می‌روند.', source:'منابع مقدماتی هوش مصنوعی' },
+{ id:24, title:'هوش مصنوعی', category:'فناوری', keywords:'AI ماشین یادگیری زبان پردازش تصویر', body:'هوش مصنوعی حوزه‌ای از علوم رایانه است که به ساخت سامانه‌هایی می‌پردازد که کارهایی مانند تشخیص الگو، فهم زبان، برنامه‌ریزی و تصمیم‌یار‌ی را انجام می‌دهند. توانایی و محدودیت هر سامانه به روش و داده‌های آن بستگی دارد.', source:'منابع مقدماتی هوش مصنوعی' },
+{ id:25, title:'واکسیناسیون', category:'سلامت و پزشکی', keywords:'واکسن ایمنی بیماری عفونی پیشگیری', body:'واکسیناسیون روشی برای آموزش دستگاه ایمنی است تا بدن بتواند در برابر عامل بیماری‌زا پاسخ دفاعی مناسب‌تری ایجاد کند. نوع واکسن، برنامه تزریق و توصیه‌ها به بیماری و شرایط فرد بستگی دارد.', source:'منابع عمومی سلامت؛ جایگزین نظر پزشک نیست' },
+{ id:26, title:'دستگاه گردش خون', category:'زیست‌شناسی و سلامت', keywords:'قلب خون رگ شریان سیاهرگ اکسیژن', body:'دستگاه گردش خون شامل قلب، خون و رگ‌هاست. قلب با انقباض‌های منظم خون را در بدن به گردش درمی‌آورد. خون اکسیژن، مواد غذایی و پیام‌رسان‌ها را جابه‌جا می‌کند و در انتقال مواد زاید نیز نقش دارد.', source:'منابع آموزشی زیست‌شناسی' },
+{ id:27, title:'آب', category:'علوم', keywords:'H2O هیدروژن اکسیژن چرخه آب', body:'آب مولکولی با فرمول شیمیایی H₂O است که هر مولکول آن از دو اتم هیدروژن و یک اتم اکسیژن تشکیل می‌شود. آب در چرخه طبیعی تبخیر، میعان و بارش گردش می‌کند و برای حیات شناخته‌شده ضروری است.', source:'منابع آموزشی علوم' },
+{ id:28, title:'تغییر اقلیم', category:'محیط زیست', keywords:'گرمایش جهانی گاز گلخانه ای دما آب و هوا', body:'تغییر اقلیم به تغییرات بلندمدت در الگوهای آب‌وهوایی گفته می‌شود. افزایش گازهای گلخانه‌ای ناشی از فعالیت‌های انسانی عامل اصلی گرمایش جهانی مشاهده‌شده در دوران معاصر است.', source:'منابع آموزشی علوم اقلیم' },
+{ id:29, title:'تنوع زیستی', category:'محیط زیست', keywords:'گونه اکوسیستم ژنتیک زیستگاه', body:'تنوع زیستی به گوناگونی حیات در سطح ژن‌ها، گونه‌ها و زیست‌بوم‌ها گفته می‌شود. حفاظت از زیستگاه‌ها، کاهش آلودگی و استفاده پایدار از منابع در حفظ آن اهمیت دارد.', source:'منابع آموزشی محیط زیست' },
+{ id:30, title:'زبان فارسی', category:'فرهنگ و ادبیات', keywords:'فارسی زبان هندواروپایی ادبیات ایران افغانستان تاجیکستان', body:'فارسی زبانی از شاخه ایرانی خانواده زبان‌های هندواروپایی است. این زبان در ایران زبان رسمی است و در افغانستان و تاجیکستان نیز گونه‌های معیار و ادبی نزدیک به آن رواج دارند.', source:'منابع زبان‌شناسی عمومی' },
+{ id:31, title:'شاهنامه', category:'فرهنگ و ادبیات', keywords:'فردوسی حماسه ایران رستم سهراب', body:'شاهنامه اثر حماسی ابوالقاسم فردوسی است که تاریخ اسطوره‌ای و پهلوانی و بخشی از روایت‌های تاریخی ایران را در قالب شعر بازگو می‌کند. این اثر از مهم‌ترین آثار ادبیات فارسی است.', source:'منابع ادبیات فارسی' },
+{ id:32, title:'موسیقی', category:'هنر', keywords:'صدا ریتم ملودی ساز فرهنگ', body:'موسیقی هنر سازمان‌دهی صدا در زمان است. عناصری مانند ریتم، ملودی، هارمونی و رنگ صوتی در شکل‌گیری گونه‌های گوناگون موسیقی نقش دارند.', source:'منابع مقدماتی هنر و موسیقی' },
+{ id:33, title:'بازی‌های المپیک', category:'ورزش', keywords:'المپیک ورزشکار رقابت کمیته بین المللی', body:'بازی‌های المپیک رویدادی بین‌المللی چندرشته‌ای است که ورزشکاران کشورهای گوناگون در آن رقابت می‌کنند. بازی‌های تابستانی و زمستانی در دوره‌های جداگانه برگزار می‌شوند.', source:'منابع عمومی تاریخ ورزش' },
+{ id:34, title:'آلودگی هوا', category:'محیط زیست و سلامت', keywords:'ذرات معلق دود آلاینده سلامت هوا', body:'آلودگی هوا زمانی رخ می‌دهد که مواد زیان‌آور مانند ذرات معلق یا برخی گازها در غلظت نامناسب وارد هوا شوند. منابع آن می‌تواند حمل‌ونقل، صنعت، سوخت‌سوزی و گردوغبار طبیعی باشد.', source:'منابع عمومی محیط زیست و سلامت' },
+{ id:35, title:'ماه', category:'نجوم', keywords:'قمر زمین مدار جزر و مد فاز ماه', body:'ماه تنها قمر طبیعی زمین است و تقریباً هر ۲۷٫۳ روز یک بار نسبت به ستارگان یک دور به دور زمین می‌گردد. تغییر زاویه ماه، زمین و خورشید باعث دیده‌شدن فازهای گوناگون ماه می‌شود.', source:'منابع پایه اخترشناسی' },
+{ id:36, title:'مریخ', category:'نجوم', keywords:'سیاره سرخ منظومه شمسی کاوشگر', body:'مریخ چهارمین سیاره از خورشید است و به دلیل وجود اکسیدهای آهن در سطحش سرخ‌رنگ دیده می‌شود. مریخ دارای جو رقیق، کلاهک‌های یخی و نشانه‌هایی از جریان آب در گذشته دور است.', source:'منابع پایه اخترشناسی' },
+{ id:37, title:'قاره آفریقا', category:'جغرافیا', keywords:'آفریقا قاره صحرا نیل کشورها', body:'آفریقا دومین قاره بزرگ زمین از نظر مساحت و جمعیت است. این قاره از نظر زبان، فرهنگ، اقلیم و زیست‌بوم بسیار متنوع است و صحرای بزرگ آفریقا در شمال آن قرار دارد.', source:'منابع آموزشی جغرافیا' },
+{ id:38, title:'قاره آسیا', category:'جغرافیا', keywords:'آسیا قاره هیمالیا چین هند ایران', body:'آسیا بزرگ‌ترین قاره زمین از نظر مساحت و جمعیت است. این قاره از نواحی قطبی تا استوایی گسترده شده و تنوع زیادی از اقلیم‌ها، زبان‌ها و فرهنگ‌ها را در بر می‌گیرد.', source:'منابع آموزشی جغرافیا' },
+{ id:39, title:'حقوق کودک', category:'حقوق و شهروندی', keywords:'کودک آموزش امنیت سلامت کنوانسیون', body:'حقوق کودک مجموعه‌ای از حقوق انسانی ویژه کودکان است؛ از جمله حق آموزش، سلامت، حمایت در برابر خشونت و مشارکت متناسب با سن. کنوانسیون حقوق کودک سازمان ملل یکی از اسناد بین‌المللی مهم این حوزه است.', source:'منابع عمومی حقوق کودک' },
+{ id:40, title:'روش علمی', category:'علوم', keywords:'فرضیه مشاهده آزمایش داده نتیجه پژوهش', body:'روش علمی رویکردی نظام‌مند برای بررسی پرسش‌هاست. مشاهده، طرح پرسش، ساخت فرضیه، طراحی آزمایش یا گردآوری داده، تحلیل نتایج و انتشار یافته‌ها از مراحل رایج آن هستند. این مراحل بسته به رشته ممکن است متفاوت باشند.', source:'منابع آموزش پژوهش' }
+];
+
+</script><script>
+(()=>{let db=Array.isArray(window.HAMYAR_KNOWLEDGE)?window.HAMYAR_KNOWLEDGE:[];const $=id=>document.getElementById(id);const messages=$('messages');let categories=[];const updateDbStatus=()=>{$('dbstatus').textContent=db.length.toLocaleString('fa-IR')+' مقاله نمونه؛ بانک بزرگ جداگانه ذخیره می‌شود';};const renderCategories=()=>{categories=[...new Set(db.map(x=>x.category).filter(Boolean))].slice(0,40);$('categories').replaceChildren();categories.forEach(c=>{const b=document.createElement('button');b.className='category';b.textContent=c;b.addEventListener('click',()=>ask(c));$('categories').append(b)});};updateDbStatus();
+const normalize=s=>String(s||'').toLocaleLowerCase('fa').replace(/[يى]/g,'ی').replace(/ك/g,'ک').replace(/[\u064B-\u065F]/g,'').replace(/[؟?!.,،؛:()\[\]{}"']/g,' ').replace(/\s+/g,' ').trim();
+const blocked=['پورنو','پورن','سکس','جنسی صریح','محتوای بزرگسال','فحشا'];
+function isBlocked(q){const n=normalize(q);return blocked.some(w=>n.includes(normalize(w)))}
+function scoreEntry(entry,query){const q=normalize(query),terms=q.split(' ').filter(t=>t.length>1);const title=normalize(entry.title),cat=normalize(entry.category),keys=normalize(entry.keywords),body=normalize(entry.body);let score=0;for(const t of terms){if(title.includes(t))score+=8;if(keys.includes(t))score+=5;if(cat.includes(t))score+=3;if(body.includes(t))score+=1}if(title===q)score+=12;return score}
+function addBubble(kind,content){const row=document.createElement('div');row.className='bubble-row '+kind;if(kind==='bot'){const av=document.createElement('div');av.className='mini-avatar';av.textContent='هـ';row.append(av)}const b=document.createElement('div');b.className='bubble';if(typeof content==='string')b.textContent=content;else b.append(content);row.append(b);messages.append(row);messages.scrollTop=messages.scrollHeight;}
+async function search(query){
+if(isBlocked(query)){addBubble('bot','این موضوع در همیار ایران قابل نمایش نیست. این نسخه برای استفاده آموزشی و مناسب دانش‌آموزان طراحی شده است.');return}
+const best=new Map();
+const keep=x=>{const score=scoreEntry(x,query);if(score>0){best.set(String(x.id),{x,score});if(best.size>30){const low=[...best.entries()].sort((a,b)=>a[1].score-b[1].score)[0];best.delete(low[0]);}}};
+db.forEach(keep);
+try{const d=await openLibrary();await new Promise((resolve,reject)=>{const tx=d.transaction(STORE,'readonly'),req=tx.objectStore(STORE).openCursor();req.onsuccess=()=>{const cur=req.result;if(cur){keep(cur.value);cur.continue();}else resolve();};req.onerror=()=>reject(req.error);});}catch(e){console.warn(e)}
+const ranked=[...best.values()].sort((a,b)=>b.score-a.score).slice(0,6);
+if(!ranked.length){addBubble('bot','در بانک اطلاعاتی فعلی مطلب مرتبطی پیدا نکردم. این به معنی نبودن پاسخ در جهان نیست؛ موضوع هنوز در نسخه فعلی بانک ذخیره نشده است.');return}
+const wrap=document.createDocumentFragment();const intro=document.createElement('div');intro.textContent='این مطالب را از بانک اطلاعاتی داخلی پیدا کردم:';wrap.append(intro);
+ranked.forEach(({x})=>{const card=document.createElement('div');card.style.cssText='margin-top:10px;padding-top:10px;border-top:1px solid #e1ebe6';const tag=document.createElement('div');tag.className='category-tag';tag.textContent=x.category||'دانش‌نامه';const h=document.createElement('h3');h.textContent=x.title;const p=document.createElement('div');p.textContent=x.body;const src=document.createElement('div');src.className='source-line';src.textContent='منبع ثبت‌شده: '+(x.source||'منبع دقیق ثبت نشده است');card.append(tag,h,p,src);wrap.append(card)});addBubble('bot',wrap);
+}
+function editDistance(a,b){
+ if(a===b)return 0;
+ if(Math.abs(a.length-b.length)>2)return 99;
+ let prev=Array.from({length:b.length+1},(_,i)=>i);
+ for(let i=1;i<=a.length;i++){
+  const cur=[i];
+  for(let j=1;j<=b.length;j++)cur[j]=Math.min(cur[j-1]+1,prev[j]+1,prev[j-1]+(a[i-1]===b[j-1]?0:1));
+  prev=cur;
+ }
+ return prev[b.length];
+}
+function socialReply(query){
+ const q=normalize(query);
+ const words=q.split(' ').filter(Boolean);
+ const greetings=['سلام','درود','سالم','سلاام','سلم','سالان','سلا'];
+ const hasGreeting=words.some(w=>greetings.includes(w) || (w.length>=3 && editDistance(w,'سلام')<=1));
+ if(hasGreeting)return 'سلام! خوش اومدی 🌿 حالت چطوره؟ چطور می‌تونم کمکت کنم؟';
+ const thanks=['ممنون','مرسی','سپاس','متشکرم','دمت گرم'];
+ if(words.some(w=>thanks.includes(w)))return 'خواهش می‌کنم! خوشحالم که می‌تونم کمک کنم 😊';
+ const bye=['خداحافظ','خدانگهدار','فعلا','بدرود'];
+ if(words.some(w=>bye.includes(w)))return 'خداحافظ! روز خوبی داشته باشی 🌱';
+ const rude=['احمق','بی‌شعور','بی شعور','نادان','نفهم','مزخرف','گمشو','خفه شو','لعنتی','کثافت','عوضی'];
+ if(rude.some(w=>q.includes(normalize(w))))return 'لطفاً محترمانه صحبت کنیم. من اینجام تا با آرامش بهت کمک کنم.';
+ if(/^(خوبی|چطوری|حالت چطوره|چه خبر|خوب هستی)[؟? ]*$/.test(q))return 'ممنونم! من آماده‌ام باهات گفتگو کنم 😊 تو چطوری؟';
+ if(/^(اسمت چیه|اسم تو چیه|تو کی هستی)[؟? ]*$/.test(q))return 'من همیار ایران هستم؛ دستیار فارسی تو! 🌿';
+ return null;
+}
+function ask(q){q=q.trim();if(!q)return;messages.querySelector('.welcome')?.remove();addBubble('user',q);const reply=socialReply(q);if(reply)addBubble('bot',reply);else search(q);$('question').value=''}
+$('form').addEventListener('submit',e=>{e.preventDefault();ask($('question').value)});
+$('newchat').addEventListener('click',()=>{messages.replaceChildren();const w=document.createElement('div');w.className='welcome';w.innerHTML='<div class="bigicon">✧</div><h2>گفت‌وگوی تازه</h2><p>سؤال یا موضوع تازه‌ای بنویس تا در بانک دانش جست‌وجو کنم.</p>';messages.append(w)});
+renderCategories();
+['منظومه شمسی','فتوسنتز','تاریخ ایران','عدد پی','اقیانوس آرام'].forEach(t=>{const b=document.createElement('button');b.className='chip';b.textContent=t;b.addEventListener('click',()=>ask(t));$('chips').append(b)});
+
+// بانک بزرگ روی دستگاه با IndexedDB نگهداری می‌شود و پس از بستن مرورگر هم باقی می‌ماند.
+const DB_NAME='hamyar-iran-offline-library', STORE='articles';
+function openLibrary(){
+ return new Promise((resolve,reject)=>{
+  const req=indexedDB.open(DB_NAME,1);
+  req.onupgradeneeded=()=>{const d=req.result;if(!d.objectStoreNames.contains(STORE))d.createObjectStore(STORE,{keyPath:'id'});};
+  req.onsuccess=()=>resolve(req.result);req.onerror=()=>reject(req.error);
+ });
+}
+async function libraryCount(){try{const d=await openLibrary();return await new Promise((resolve,reject)=>{const r=d.transaction(STORE,'readonly').objectStore(STORE).count();r.onsuccess=()=>resolve(r.result||0);r.onerror=()=>reject(r.error);});}catch(e){return 0;}}
+async function saveLibrary(items){
+ const d=await openLibrary();
+ await new Promise((resolve,reject)=>{const tx=d.transaction(STORE,'readwrite'),store=tx.objectStore(STORE);for(const item of items){if(item&&item.id!==undefined&&item.title&&item.body)store.put(item);}tx.oncomplete=resolve;tx.onerror=()=>reject(tx.error);tx.onabort=()=>reject(tx.error);});
+}
+function mapRecord(raw,index){
+ const title=String(raw.title||raw.name||'').trim();
+ const body=String(raw.text||raw.body||raw.content||raw.article||'').trim();
+ if(!title||!body)return null;
+ const topic=String(raw.topic||raw.category||'دانش‌نامه').trim();
+ const url=String(raw.article_url||raw.url||'').trim();
+ return {id:url||('hf:'+title+':'+index),title,category:topic,keywords:[title,topic,raw.keywords||''].join(' '),body,source:url||String(raw.website_url||'ویکی‌پدیای فارسی')};
+}
+async function importJsonl(file,help){
+ // خواندن تکه‌ای فایل؛ بدون وابستگی به TextDecoderStream که در بعضی مرورگرهای موبایل نیست.
+ const decoder=new TextDecoder('utf-8');
+ const chunkSize=512*1024;
+ let rest='',lineNo=0,total=0,batch=[],bad=0;
+ async function processLines(text){
+  const pieces=(rest+text).split(/\r?\n/);rest=pieces.pop()||'';
+  for(const line of pieces){
+   if(!line.trim())continue;
+   lineNo++;
+   try{const item=mapRecord(JSON.parse(line),lineNo);if(item)batch.push(item);else bad++;}
+   catch(e){bad++;}
+   if(batch.length>=200){
+    await saveLibrary(batch);total+=batch.length;batch=[];
+    help.textContent='در حال واردسازی: '+total.toLocaleString('fa-IR')+' مقاله';
+   }
+  }
+ }
+ for(let offset=0;offset<file.size;offset+=chunkSize){
+  const buffer=await file.slice(offset,Math.min(offset+chunkSize,file.size)).arrayBuffer();
+  await processLines(decoder.decode(buffer,{stream:offset+chunkSize<file.size}));
+ }
+ await processLines(decoder.decode());
+ if(rest.trim()){
+  lineNo++;
+  try{const item=mapRecord(JSON.parse(rest),lineNo);if(item)batch.push(item);else bad++;}
+  catch(e){bad++;}
+ }
+ if(batch.length){await saveLibrary(batch);total+=batch.length;}
+ return {total,bad,lineNo};
+}
+async function importJson(file,help){const parsed=JSON.parse(await file.text());const raw=Array.isArray(parsed)?parsed:(Array.isArray(parsed.articles)?parsed.articles:[]);let batch=[],total=0;for(let i=0;i<raw.length;i++){const item=mapRecord(raw[i],i);if(item)batch.push(item);if(batch.length>=250){await saveLibrary(batch);total+=batch.length;batch=[];help.textContent='در حال واردسازی: '+total.toLocaleString('fa-IR')+' مقاله';}}if(batch.length){await saveLibrary(batch);total+=batch.length;}return total;}
+libraryCount().then(n=>{$('dbstatus').textContent=(n+db.length).toLocaleString('fa-IR')+' مقاله در بانک آفلاین';});
+$('dbfiles').addEventListener('change',async ev=>{
+ const files=[...(ev.target.files||[])];if(!files.length)return;const help=$('importhelp');let total=0;help.textContent='در حال وارد کردن فایل‌ها…';
+ try{let bad=0;for(const file of files){if(file.name.toLowerCase().endsWith('.jsonl')){const result=await importJsonl(file,help);total+=result.total;bad+=result.bad;}else{total+=await importJson(file,help);}}
+  const count=await libraryCount();$('dbstatus').textContent=(count+db.length).toLocaleString('fa-IR')+' مقاله در بانک آفلاین';
+  help.textContent=total?('با موفقیت '+total.toLocaleString('fa-IR')+' مقاله وارد شد.'+(bad?' ('+bad.toLocaleString('fa-IR')+' سطر قابل‌خواندن نبود.)':'')+' اطلاعات روی همین مرورگر ذخیره شد.'):'هیچ مقاله قابل‌خواندنی پیدا نشد؛ ممکن است ساختار فایل متفاوت باشد.';
+ }catch(err){help.textContent='خطا در واردسازی: '+(err.message||'فضای ذخیره‌سازی یا قالب فایل مشکل دارد.');console.error(err);}ev.target.value='';
+});
+
+})();
+</script></body></html>
